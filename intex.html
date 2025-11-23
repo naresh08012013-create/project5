@@ -1,0 +1,80 @@
+// ...existing code...
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Text styling properties</title>
+    <style>
+        *{
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .text1{
+            color: blue;
+            font-size: 20px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .p1{
+            color: red;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        div{
+            border: 2px solid rgb(137, 180, 28);
+            width: 750px;
+            height: 100px;
+            background-color: rgb(17, 222, 116);
+        }
+        #mydiv{
+            transform: rotateX(355deg);
+        }
+        h1{
+            text-decoration: underline;
+            text-transform: uppercase; 
+        }
+        h2{
+            text-decoration: underline overline;
+            text-transform: lowercase; 
+        }
+        h3{
+            text-decoration: line-through;
+            text-transform: capitalize; 
+        }
+        h4{
+            text-decoration: overline;
+            text-transform: none; 
+        }
+        #text{
+            text-shadow: 9px 7px 5px red;
+        }
+        #box{
+            border: 2px solid black;
+            width: 300px;
+            height: 150px;
+            background-color: yellow;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .indent{
+            text-indent: 16px; /* 16px or -3cm */
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">Text Styling Properties</h1>
+    <div id="box">Text Styling Property</div>
+    <div>
+        <p class="indent">This is text styling property example for text indent.</p>
+        <p class="indent">This is text styling property</p>
+    </div>
+    <h1>Text Styling Properties</h1>
+    <h2>This is heading</h2>
+    <h3>This is upper case</h3>
+    <h4>This is lower case</h4>
+    <div id="mydiv">code</div>
+    <h1 class="text1">This is heading</h1>
+    <p class="p1">This is text styling</p>
+</body>
+</html>
+// ...existing code...
